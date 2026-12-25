@@ -1,8 +1,13 @@
+import os
+
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession
 from sqlalchemy.orm import sessionmaker, declarative_base
 
 # POSTGRESQL
-DATABASE_URL = "postgresql+asyncpg://postgres:postgres@localhost:5432/fuel_db"
+DATABASE_URL = os.getenv(
+    "DATABASE_URL",
+    "postgresql+asyncpg://postgres:postgres@localhost:5432/fuel_db",
+)
 
 engine = create_async_engine(DATABASE_URL, echo=True)
 

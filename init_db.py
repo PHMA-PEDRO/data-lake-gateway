@@ -1,5 +1,6 @@
 import asyncio
 from app.core.database import engine, Base
+from app.models import supply  # registra a tabela no Base
 
 #inciar banco de dados  
 
