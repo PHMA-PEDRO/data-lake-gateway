@@ -26,3 +26,4 @@ Basta ter o Docker instalado e rodar:
 
 ```bash
 docker-compose up --build
+```
